@@ -78,13 +78,6 @@ foreach ($test_array as $key => $value) {
 $temp = $test_array[$test_min_index];
 $test_array[$test_min_index] = $test_array[$test_max_index];
 $test_array[$test_max_index] = $temp;
-
-echo "<h2>Дополнительная проверка</h2>";
-echo "Минимум: $test_min, индекс: $test_min_index<br>";
-echo "Максимум: $test_max, индекс: $test_max_index<br>";
-echo "Массив после обмена:<pre>";
-print_r($test_array);
-echo "</pre>";
 ?>
 
 </body>
